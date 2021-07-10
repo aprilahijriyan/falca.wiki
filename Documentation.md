@@ -17,6 +17,39 @@ Falca has also adopted features from several popular frameworks such as Flask an
 If you haven't installed falca, you should first read our [README.md](https://github.com/aprilahijriyan/falca#installation) file.
 I highly recommend reading the [falcon documentation](https://falcon.readthedocs.io/en/stable/) first. So you will easily learn how falca works.
 
-## Learn by example
+## Learn By Example
+
+Falca has provided a sample project, which can be seen via the link below.
+
+* [ASGI](https://github.com/aprilahijriyan/falca/tree/main/examples/asgi)
+* [WSGI](https://github.com/aprilahijriyan/falca/tree/main/examples/wsgi)
 
 
+## First Steps
+
+```python
+# app.py
+
+from falca.app import WSGI # or ASGI
+from falca.responses import JSONResponse
+
+# Falca app is similar to flask which accepts first parameter as app name and also app root path
+app = WSGI(__name__)
+
+# Also has a shortcut feature for creating endpoints
+@app.route("/")
+def index():
+    # And we return a JSON response
+    return JSONResponse({"message": "hello world"})
+
+```
+
+Run the app with gunicorn
+
+```
+$ gunicorn app:app 
+[2021-07-10 18:45:27 +0700] [16671] [INFO] Starting gunicorn 20.1.0
+[2021-07-10 18:45:27 +0700] [16671] [INFO] Listening at: http://127.0.0.1:8000 (16671)
+[2021-07-10 18:45:27 +0700] [16671] [INFO] Using worker: sync
+[2021-07-10 18:45:27 +0700] [16672] [INFO] Booting worker with pid: 16672
+```
