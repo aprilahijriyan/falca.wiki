@@ -53,3 +53,7 @@ $ gunicorn app:app
 [2021-07-10 18:45:27 +0700] [16671] [INFO] Using worker: sync
 [2021-07-10 18:45:27 +0700] [16672] [INFO] Booting worker with pid: 16672
 ```
+
+Go to http://127.0.0.1:8000/ and you will see like in the picture.
+
+<img width="267" alt="1" src="https://user-images.githubusercontent.com/37798612/125162305-451e3280-e1b1-11eb-8552-067bf21f7b89.png">
