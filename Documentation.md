@@ -57,3 +57,22 @@ $ gunicorn app:app
 Go to http://127.0.0.1:8000/ and you will see like in the picture.
 
 <img width="267" alt="1" src="https://user-images.githubusercontent.com/37798612/125162305-451e3280-e1b1-11eb-8552-067bf21f7b89.png">
+
+
+## Application
+
+You can use the WSGI or ASGI applications, but you have to remember a few notes below:
+
+### WSGI
+
+Notes for WSGI
+
+* You cannot use WebSocket.
+* You can only create responders without `async def`.
+
+### ASGI
+
+Notes for ASGI
+
+* You can use WebSocket.
+* You can only create responders with `async def`.
