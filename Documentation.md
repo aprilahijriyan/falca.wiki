@@ -76,3 +76,25 @@ Notes for ASGI
 
 * You can use WebSocket.
 * You can only create responders with `async def`.
+
+
+## Path Parameters
+
+Falca doesn't change the routing path of the falcon framework, it's just that all responders no longer accept Request and Response objects.
+For further information, please read https://falcon.readthedocs.io/en/stable/api/routing.html
+
+## Serializers
+
+TODO
+
+## Dependencies
+
+TODO
+
+## Query Parameters
+
+TODO
+
+## Request Body
+
+TODO
